@@ -1,0 +1,11 @@
+.dados-merc{
+    background-color: rgba(231, 228, 228, 0.932);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.dados-merc h3{
+    color: green;
+}
+
+

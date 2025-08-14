@@ -1,0 +1,37 @@
+.cards-pai{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* ou space-between, se quiser espaçamento */
+  gap: 20px; /* espaçamento entre os cards */
+  max-width: 1000px;
+  margin: 0 auto; /* centraliza o container */
+}
+
+.investir{
+    width: 61%;
+    text-align: start;
+}
+
+.cards {
+  background-color: #e6f7e6; /* Verde claro */
+  border-radius: 8px;        /* Cantos arredondados */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  padding: 20px;             /* Espaço interno */
+  margin: 10px;              /* Espaço externo */
+  font-family: Arial, sans-serif;
+  flex: 1 1 250px; /* permite que os cards se ajustem */
+  max-width: 300px;
+  text-align: left;
+}
+
+.cards h3 {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.cards p {
+  font-size: 1em;
+  line-height: 1.4;
+}
+

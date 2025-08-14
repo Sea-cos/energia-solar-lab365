@@ -1,0 +1,19 @@
+.produtos-pai{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* ou space-between, se quiser espaçamento */
+  gap: 20px; /* espaçamento entre os cards */
+}
+
+.produtos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(231, 228, 228, 0.932);
+    width: 300px;
+    padding: 10px;
+}
+
+.produtos img {
+    width: 150px
+}

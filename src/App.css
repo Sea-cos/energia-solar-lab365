@@ -1,0 +1,22 @@
+.header-app {
+  background-color: #282c34;
+  color: #fff;
+  padding: 10px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.header-app h1 {
+  margin: 2px;
+}
+
+.main-app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
